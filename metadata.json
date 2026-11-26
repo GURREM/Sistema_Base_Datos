@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Información para el Control y Registro de Libros de Bibliotecas (BDOO)",
+  "description": "Desarrollo de un Sistema de Información para el Control y Registro de Libros de Bibliotecas, Incorporando una Base de Datos Orientada a Objetos (BDOO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

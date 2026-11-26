@@ -1,0 +1,39 @@
+1. Título del Proyecto
+Desarrollo de un Sistema de Información para el Control y Registro de Libros de Bibliotecas, Incorporando una Base de Datos Orientada a Objetos.
+2. Identificación del Problema
+En la actualidad, el control y registro de libros en las bibliotecas se realiza de manera manual o mediante registros dispersos en planillas de cálculo (Excel) y fichas físicas. Esto genera dificultades para:
+•	Llevar un control actualizado del inventario de libros disponibles.
+•	Verificar en tiempo real qué libros están prestados, disponibles o vencidos.
+•	Identificar a los usuarios con préstamos atrasados.
+•	Generar reportes confiables sobre el estado de los libros y el historial de préstamos.
+•	Representar de forma natural las relaciones y jerarquías entre los distintos tipos de libros y usuarios, algo que un modelo puramente relacional dificulta.
+Esta situación provoca pérdida de tiempo en la atención a los usuarios, extravío de materiales, duplicidad de registros y ausencia de información centralizada, lo que afecta la eficiencia del servicio bibliotecario.
+3. Objetivo General
+Desarrollar un sistema de información para el control y registro de libros en bibliotecas, incorporando una base de datos orientada a objetos (BDOO), con el fin de optimizar el control de inventario, los préstamos y devoluciones, y facilitar la generación de reportes confiables para el personal de la biblioteca.
+4. Objetivos Específicos
+Identificar los requerimientos funcionales del personal y usuarios de la biblioteca respecto al control y registro de libros.
+•	Utilizar herramientas UML (diagramas de casos de uso, clases y secuencia) para el análisis y diseño orientado a objetos del sistema.
+•	Diseñar el esquema de clases persistentes, aplicando herencia, encapsulamiento y polimorfismo para modelar los distintos tipos de libros y usuarios.
+•	Diseñar la base de datos orientada a objetos, definiendo objetos, clases, atributos, métodos y relaciones entre ellos.
+•	Implementar la base de datos utilizando un Sistema Gestor de Base de Datos Orientado a Objetos (BDOO) o las extensiones orientadas a objetos de un motor como PostgreSQL.
+•	Desarrollar consultas para el registro, control y seguimiento de préstamos, devoluciones y multas por retraso.
+•	Generar reportes de disponibilidad, préstamos vigentes, préstamos vencidos e historial de usuarios.
+5. Alcances (Requerimientos del Usuario)
+•	El sistema permitirá registrar libros como objetos, con sus respectivos atributos (título, autor, categoría, código, estado, cantidad de ejemplares) y comportamientos propios.
+•	El sistema permitirá modelar distintos tipos de libros mediante herencia de clases (por ejemplo, según categoría o tipo de material).
+•	El sistema permitirá registrar a los usuarios de la biblioteca (estudiantes, docentes, público general) con sus datos personales.
+•	Se podrá registrar el préstamo de un libro a un usuario, indicando fecha de préstamo y fecha límite de devolución.
+•	Se podrá registrar la devolución de libros, actualizando automáticamente su disponibilidad.
+•	El sistema calculará automáticamente las multas por devolución fuera de la fecha límite.
+•	Se generará un reporte diario de préstamos y devoluciones realizados.
+•	Se generará un reporte de libros con préstamo vencido (no devueltos a tiempo).
+•	Se realizarán consultas de disponibilidad de un libro por título, autor o categoría.
+•	El sistema llevará un historial de préstamos por usuario.
+6. Limitaciones del Proyecto
+•	El sistema no gestionará la compra ni adquisición de nuevos libros; solo el registro de los ya existentes en el inventario.
+•	No se incluirá un módulo de pagos en línea para el cobro de multas; el registro de multas será solo informativo dentro del sistema.
+•	El sistema no contemplará la gestión de múltiples sucursales o sedes de biblioteca; se limitará a una sola biblioteca.
+•	No se desarrollará una aplicación móvil; el sistema será de tipo web/escritorio.
+•	No se incluirá un módulo de digitalización de contenido (no se subirán archivos digitales de libros, solo su registro y control físico).
+•	No se contempla la integración con sistemas externos de otras bibliotecas o redes interbibliotecarias.
+•	El sistema se enfocará exclusivamente en el control de libros; no incluirá otros recursos multimedia.

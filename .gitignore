@@ -1,0 +1,58 @@
+# Dependencias
+node_modules/
+jspm_packages/
+
+# Producción y compilación
+build/
+dist/
+dist-ssr/
+server.js
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Cobertura de pruebas y cachés
+coverage/
+*.lcov
+.nyc_output
+.npm
+.eslintcache
+.cache/
+.vite/
+.temp/
+.tmp/
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Herramientas de IA
+.aistudio/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos de bases de datos locales / temporales (opcional)
+*.sqlite
+*.sqlite3
+*.db
